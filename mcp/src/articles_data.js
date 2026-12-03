@@ -960,6 +960,14 @@ export const ARTICLES = [
     "url": "https://grant-navigator.pages.dev/articles/TypesofhomeimprovementgrantsOverviewandK"
   },
   {
+    "site": "Grant Navigator",
+    "slug": "grant-navigator",
+    "title": "Overview of small business grants: Overview and Key Points (December 2026)",
+    "description": "General information about Overview of small business grants as of December 2026. Learn the key points, verification steps, and how to research current details.",
+    "category": "Business Grants",
+    "url": "https://grant-navigator.pages.dev/articles/OverviewofsmallbusinessgrantsOverviewand"
+  },
+  {
     "site": "Tax Filing Guide",
     "slug": "tax-filing-guide",
     "title": "How to File Your US Taxes in 2026: Complete Guide for Beginners",
@@ -1886,6 +1894,14 @@ export const ARTICLES = [
     "description": "General information about Tax filing deadlines as of December 2026. Learn the key points, verification steps, and how to research current details.",
     "category": "Tax Filing",
     "url": "https://tax-filing-guide.pages.dev/articles/TaxfilingdeadlinesOverviewandKeyPointsDe"
+  },
+  {
+    "site": "Tax Filing Guide",
+    "slug": "tax-filing-guide",
+    "title": "Expenses that qualify as deductions: Overview and Key Points (December 2026)",
+    "description": "General information about Expenses that qualify as deductions as of December 2026. Learn the key points, verification steps, and how to research current details.",
+    "category": "Deductions",
+    "url": "https://tax-filing-guide.pages.dev/articles/ExpensesthatqualifyasdeductionsOverviewa"
   },
   {
     "site": "Mortgage Guide",
@@ -8080,6 +8096,14 @@ export const ARTICLES = [
     "url": "https://retirement-guide.pages.dev/articles/KeyBasicsandCurrentConsiderationsOvervie"
   },
   {
+    "site": "Retirement Guide",
+    "slug": "retirement-guide",
+    "title": "When to claim benefits: Overview and Key Points (December 2026)",
+    "description": "General information about When to claim benefits as of December 2026. Learn the key points, verification steps, and how to research current details.",
+    "category": "Social Security",
+    "url": "https://retirement-guide.pages.dev/articles/WhentoclaimbenefitsOverviewandKeyPointsD"
+  },
+  {
     "site": "Small Business Guide",
     "slug": "small-business-guide",
     "title": "How to Start a Small Business in 2026: Complete Guide",
@@ -9854,6 +9878,14 @@ export const ARTICLES = [
     "description": "General information about Key Basics and Current Considerations as of December 2026. Learn the key points, verification steps, and how to research current details.",
     "category": "Portfolio",
     "url": "https://investing-guide.pages.dev/articles/KeyBasicsandCurrentConsiderationsOvervie"
+  },
+  {
+    "site": "Investing Guide",
+    "slug": "investing-guide",
+    "title": "Core investing principles: Overview and Key Points (December 2026)",
+    "description": "General information about Core investing principles as of December 2026. Learn the key points, verification steps, and how to research current details.",
+    "category": "Investing Basics",
+    "url": "https://investing-guide.pages.dev/articles/CoreinvestingprinciplesOverviewandKeyPoi"
   },
   {
     "site": "Pet Insurance Guide",
@@ -22814,6 +22846,14 @@ export const ARTICLES = [
     "description": "General information about How to choose an exchange as of December 2026. Learn the key points, verification steps, and how to research current details.",
     "category": "Trading",
     "url": "https://crypto-guide-aor.pages.dev/articles/HowtochooseanexchangeOverviewandKeyPoint"
+  },
+  {
+    "site": "Crypto Guide",
+    "slug": "crypto-guide",
+    "title": "Key Basics and Current Considerations: Overview and Key Points (December 2026)",
+    "description": "General information about Key Basics and Current Considerations as of December 2026. Learn the key points, verification steps, and how to research current details.",
+    "category": "Investing",
+    "url": "https://crypto-guide-aor.pages.dev/articles/KeyBasicsandCurrentConsiderationsOvervie"
   },
   {
     "site": "Forex Guide",
