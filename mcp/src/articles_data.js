@@ -968,6 +968,22 @@ export const ARTICLES = [
     "url": "https://grant-navigator.pages.dev/articles/OverviewofsmallbusinessgrantsOverviewand"
   },
   {
+    "site": "Grant Navigator",
+    "slug": "grant-navigator",
+    "title": "Types of personal financial aid: Overview and Key Points (December 2026)",
+    "description": "General information about Types of personal financial aid as of December 2026. Learn the key points, verification steps, and how to research current details.",
+    "category": "Personal Aid",
+    "url": "https://grant-navigator.pages.dev/articles/TypesofpersonalfinancialaidOverviewandKe"
+  },
+  {
+    "site": "Grant Navigator",
+    "slug": "grant-navigator",
+    "title": "Key Basics and Current Considerations: Overview and Key Points (January 2027)",
+    "description": "General information about Key Basics and Current Considerations as of January 2027. Learn the key points, verification steps, and how to research current details.",
+    "category": "Energy",
+    "url": "https://grant-navigator.pages.dev/articles/KeyBasicsandCurrentConsiderationsOvervie"
+  },
+  {
     "site": "Tax Filing Guide",
     "slug": "tax-filing-guide",
     "title": "How to File Your US Taxes in 2026: Complete Guide for Beginners",
@@ -1902,6 +1918,14 @@ export const ARTICLES = [
     "description": "General information about Expenses that qualify as deductions as of December 2026. Learn the key points, verification steps, and how to research current details.",
     "category": "Deductions",
     "url": "https://tax-filing-guide.pages.dev/articles/ExpensesthatqualifyasdeductionsOverviewa"
+  },
+  {
+    "site": "Tax Filing Guide",
+    "slug": "tax-filing-guide",
+    "title": "Tracking expenses as a freelancer: Overview and Key Points (December 2026)",
+    "description": "General information about Tracking expenses as a freelancer as of December 2026. Learn the key points, verification steps, and how to research current details.",
+    "category": "Freelancer",
+    "url": "https://tax-filing-guide.pages.dev/articles/TrackingexpensesasafreelancerOverviewand"
   },
   {
     "site": "Mortgage Guide",
@@ -9886,6 +9910,22 @@ export const ARTICLES = [
     "description": "General information about Core investing principles as of December 2026. Learn the key points, verification steps, and how to research current details.",
     "category": "Investing Basics",
     "url": "https://investing-guide.pages.dev/articles/CoreinvestingprinciplesOverviewandKeyPoi"
+  },
+  {
+    "site": "Investing Guide",
+    "slug": "investing-guide",
+    "title": "Stock investing basics: Overview and Key Points (December 2026)",
+    "description": "General information about Stock investing basics as of December 2026. Learn the key points, verification steps, and how to research current details.",
+    "category": "Stocks",
+    "url": "https://investing-guide.pages.dev/articles/StockinvestingbasicsOverviewandKeyPoints"
+  },
+  {
+    "site": "Investing Guide",
+    "slug": "investing-guide",
+    "title": "Key Basics and Current Considerations: Overview and Key Points (January 2027)",
+    "description": "General information about Key Basics and Current Considerations as of January 2027. Learn the key points, verification steps, and how to research current details.",
+    "category": "Bonds",
+    "url": "https://investing-guide.pages.dev/articles/KeyBasicsandCurrentConsiderationsOvervie"
   },
   {
     "site": "Pet Insurance Guide",
@@ -18469,6 +18509,14 @@ export const ARTICLES = [
     "title": "Key Basics and Current Considerations: Overview and Key Points (December 2026)",
     "description": "General information about Key Basics and Current Considerations as of December 2026. Learn the key points, verification steps, and how to research current details.",
     "category": "Investing",
+    "url": "https://hsa-guide.pages.dev/articles/KeyBasicsandCurrentConsiderationsOvervie"
+  },
+  {
+    "site": "HSA Guide",
+    "slug": "hsa-guide",
+    "title": "Key Basics and Current Considerations: Overview and Key Points (January 2027)",
+    "description": "General information about Key Basics and Current Considerations as of January 2027. Learn the key points, verification steps, and how to research current details.",
+    "category": "Withdrawals",
     "url": "https://hsa-guide.pages.dev/articles/KeyBasicsandCurrentConsiderationsOvervie"
   },
   {
@@ -27184,6 +27232,14 @@ export const ARTICLES = [
     "url": "https://annuity-guide.pages.dev/articles/KeyBasicsandCurrentConsiderationsOvervie"
   },
   {
+    "site": "Annuity Guide",
+    "slug": "annuity-guide",
+    "title": "Key Basics and Current Considerations: Overview and Key Points (January 2027)",
+    "description": "General information about Key Basics and Current Considerations as of January 2027. Learn the key points, verification steps, and how to research current details.",
+    "category": "Comparison",
+    "url": "https://annuity-guide.pages.dev/articles/KeyBasicsandCurrentConsiderationsOvervie"
+  },
+  {
     "site": "Credit Card Rewards Guide",
     "slug": "credit-card-rewards-guide",
     "title": "Credit Card Rewards Guide: Rewards Basics Guide 2026",
@@ -35821,6 +35877,14 @@ export const ARTICLES = [
     "title": "Key Basics and Current Considerations: Overview and Key Points (December 2026)",
     "description": "General information about Key Basics and Current Considerations as of December 2026. Learn the key points, verification steps, and how to research current details.",
     "category": "Long-Term",
+    "url": "https://disability-insurance-guide.pages.dev/articles/KeyBasicsandCurrentConsiderationsOvervie"
+  },
+  {
+    "site": "Disability Insurance Guide",
+    "slug": "disability-insurance-guide",
+    "title": "Key Basics and Current Considerations: Overview and Key Points (January 2027)",
+    "description": "General information about Key Basics and Current Considerations as of January 2027. Learn the key points, verification steps, and how to research current details.",
+    "category": "SSDI",
     "url": "https://disability-insurance-guide.pages.dev/articles/KeyBasicsandCurrentConsiderationsOvervie"
   },
   {
