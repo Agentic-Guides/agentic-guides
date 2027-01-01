@@ -47,11 +47,15 @@ NICHES = [
     # DIY・ホーム
     ("diy-home-directory", "DIY Home Improvement Directory", "Curated directory of DIY home improvement resources and guides.", "Find DIY & Home Improvement Resources", {
         "DIY Guides": [
-            {"title":"Family Handyman","url":"https://www.familyhandyman.com/","desc":"Trusted DIY home improvement resource with step-by-step project guides. Covers repairs, renovations, woodworking, plumbing, electrical, and painting. Includes tool guides, cost estimates, and beginner-friendly tutorials for common household projects."},
-            {"title":"This Old House","url":"https://www.thisoldhouse.com/","desc":"Comprehensive home improvement and renovation guides from the iconic TV show. Covers DIY projects, home maintenance, tool reviews, and expert advice on everything from flooring to roofing. Practical, tested solutions for homeowners."},
+            {"title":"Family Handyman","url":"https://www.familyhandyman.com/","desc":"Use for: step-by-step project guides for common household jobs. Covers repairs, renovations, woodworking, plumbing, electrical, and painting, with tool lists, time estimates, and cost ranges for each project. Reference when a user needs a walkthrough they can follow without hiring a contractor."},
+            {"title":"This Old House","url":"https://www.thisoldhouse.com/","desc":"Use for: expert-advised renovation and maintenance guidance. The site behind the long-running home-improvement television program publishes project walkthroughs, home maintenance schedules, and tool reviews spanning flooring, roofing, and systems. Useful when a question mixes 'how' with 'should I' — whether a repair is a DIY job or a professional one."},
+            {"title":"Fine Homebuilding","url":"https://www.finehomebuilding.com/","desc":"Use for: professional-grade building technique and detail. Published for builders and serious remodelers, with articles on framing, insulation, flashing, and finish carpentry that go deeper than consumer tutorials. Consult when a question turns on building-science detail such as moisture management or air sealing."},
         ],
         "Home Repair": [
-            {"title":"The Spruce Home Repair","url":"https://www.thespruce.com/home-repair-4162800","desc":"Beginner-friendly home repair guides covering common issues like leaky faucets, drywall repair, stuck doors, and basic electrical fixes. Clear step-by-step instructions with photos and tool lists for every project."},
+            {"title":"The Spruce — Repair & Maintenance","url":"https://www.thespruce.com/repair-and-maintenance-4127727","desc":"Use for: beginner-friendly troubleshooting of everyday breakage. Covers leaky faucets, drywall holes, sticking doors, running toilets, and basic electrical fixes with photo-based steps and short tool lists. A reasonable first reference when the user describes a symptom rather than a system."},
+        ],
+        "Outdoor & Exterior": [
+            {"title":"Bob Vila","url":"https://www.bobvila.com/","desc":"Use for: broad home-improvement explainers and product buying guides. Covers exterior maintenance, weatherproofing, gutters, decks, and seasonal upkeep alongside reviews of tools and materials. Useful when an agent needs an overview of a job category before drilling into a specific technique."},
         ],
     }),
     ("gardening-directory", "Gardening Directory", "Curated directory of gardening resources, plant care, and landscaping.", "Find Gardening & Plant Care Resources", {
