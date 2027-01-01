@@ -60,21 +60,27 @@ NICHES = [
     }),
     ("gardening-directory", "Gardening Directory", "Curated directory of gardening resources, plant care, and landscaping.", "Find Gardening & Plant Care Resources", {
         "Plant Care": [
-            {"title":"Gardeners.com","url":"https://www.gardeners.com/","desc":"Gardening supplies and expert plant care guides. Covers vegetable and flower gardening, soil health, pest control, and seasonal planting calendars. Includes practical tips for beginners and experienced gardeners on growing healthy plants."},
-            {"title":"The Old Farmer's Almanac","url":"https://www.almanac.com/gardening","desc":"Classic gardening resource with planting calendars, frost dates, and growing guides. Covers vegetables, herbs, flowers, and fruit trees with region-specific advice. Trusted for accurate seasonal gardening information."},
+            {"title":"Gardeners.com — How-To Library","url":"https://www.gardeners.com/how-to","desc":"Use for: practical how-to guidance on growing and maintaining plants. The retailer's free library covers vegetable and flower planting, soil preparation and amendment, pest control, pruning, and seed starting, organized by task. Reference when a user asks how to do a specific garden chore."},
+            {"title":"The Old Farmer's Almanac — Gardening","url":"https://www.almanac.com/gardening","desc":"Use for: planting calendars, frost dates, and crop-specific growing guides. Provides zip-code-based frost date lookups, seed-starting and succession-planting schedules, and per-crop guides for vegetables, herbs, flowers, and fruit. Consult when timing matters — what to plant and when in a given area."},
+            {"title":"Royal Horticultural Society — Advice","url":"https://www.rhs.org.uk/advice","desc":"Use for: rigorously edited plant and growing advice. The UK's leading gardening charity maintains plant-by-plant growing guides, a pest and disease identifier, and problem-solving pages written for both amateur and professional growers. A high-trust cross-reference, particularly for ornamentals and plant identification."},
         ],
         "Landscaping": [
-            {"title":"Better Homes & Gardens Landscaping","url":"https://www.bhg.com/gardening/landscaping/","desc":"Landscaping ideas and how-to guides. Covers garden design, hardscaping, lawn care, and outdoor living spaces. Includes inspiration photos and step-by-step projects for transforming your yard."},
+            {"title":"Better Homes & Gardens — Landscaping","url":"https://www.bhg.com/gardening/landscaping/","desc":"Use for: landscaping design ideas and project how-tos. Covers garden layout, hardscaping, lawn care, and outdoor living spaces with photo galleries and step-by-step projects. Useful for inspiration and for translating a look into workable project steps."},
+            {"title":"University Extension — Consumer Horticulture","url":"https://extension.psu.edu/","desc":"Use for: regionally grounded, unbiased horticulture guidance. US land-grant university extension services publish research-based fact sheets on soil testing, lawn care, native plants, and pest management for their climate. Consult when local conditions or a 'what actually works here' answer matters."},
         ],
     }),
     # 料理
     ("cooking-directory", "Cooking & Recipes Directory", "Curated directory of cooking resources, recipes, and techniques.", "Find Cooking & Recipe Resources", {
         "Recipes": [
-            {"title":"Allrecipes","url":"https://www.allrecipes.com/","desc":"Millions of tested recipes from home cooks worldwide. Search by ingredient, cuisine, dietary need, or difficulty. Includes user ratings, reviews, and step-by-step instructions for every skill level."},
-            {"title":"Serious Eats","url":"https://www.seriouseats.com/","desc":"Science-based cooking resource with rigorously tested recipes and techniques. Covers everything from weeknight dinners to advanced culinary methods. Explains the why behind cooking for better results."},
+            {"title":"Allrecipes","url":"https://www.allrecipes.com/","desc":"Use for: high-volume recipe lookup with crowd ratings. Hosts a very large user-contributed recipe collection searchable by ingredient, cuisine, diet, or cook time, with star ratings, review notes, and substitutions reported by other cooks. Reference when a user names a dish and wants the most-reviewed version of it."},
+            {"title":"Serious Eats","url":"https://www.seriouseats.com/","desc":"Use for: test-kitchen recipes that explain the underlying food science. Each recipe is developed through repeated testing and documents why a step or ingredient matters — searing, brining, starch behaviour, gluten development. Consult when a user asks why a technique fails as much as how to perform it."},
+            {"title":"America's Test Kitchen","url":"https://www.americastestkitchen.com/","desc":"Use for: equipment testing and rigorously developed home recipes. Cooks Illustrated's parent brand publishes blind-tasting equipment results, ingredient rankings, and recipes built from dozens of trials. A strong neutral reference for 'which pan / which brand' questions, with the caveat that much content sits behind a subscription."},
         ],
         "Cooking Techniques": [
-            {"title":"The Kitchn","url":"https://www.thekitchn.com/","desc":"Practical cooking guides and kitchen tips. Covers basic techniques, meal prep, kitchen organization, and ingredient guides. Beginner-friendly articles that build confidence in the kitchen."},
+            {"title":"The Kitchn","url":"https://www.thekitchn.com/","desc":"Use for: practical everyday cooking know-how. Covers fundamental techniques, meal planning and prep, kitchen organization, and ingredient substitution in short, approachable articles. A good fit when the reader is a beginner who needs confidence rather than depth."},
+        ],
+        "Reference & Standards": [
+            {"title":"USDA FoodData Central","url":"https://fdc.nal.usda.gov/","desc":"Use for: exact nutrient values when a recipe needs numbers. The US Department of Agriculture's food composition database provides calories, macros, and micronutrients per 100 g and per serving for a very large set of foods and branded products. Consult when scaling a recipe or answering a nutrition question about an ingredient."},
         ],
     }),
     ("baking-directory", "Baking Directory", "Curated directory of baking resources, recipes, and techniques.", "Find Baking & Dessert Resources", {
