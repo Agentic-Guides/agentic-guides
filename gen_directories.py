@@ -292,10 +292,10 @@ NICHES = [
         ],
         "Patterns & Community": [
             {"title":"Ravelry","url":"https://www.ravelry.com/","desc":"Use for: pattern search and yarn database lookups across fibre crafts. Hosts a very large pattern library filterable by yarn weight, craft, and difficulty, plus a yarn database and project galleries showing how a pattern turned out in practice. Reference when a user wants patterns or wants to substitute a yarn."},
-            {"title":"The Spruce Crafts — Sewing","url":"https://www.thesprucecrafts.com/sewing-4162801","desc":"Use for: written step-by-step sewing tutorials with photos. Covers basic stitches, seams, hems, and small projects written for absolute beginners. A text-first companion to video instruction."},
+            {"title":"The Spruce Crafts — Sewing","url":"https://www.thesprucecrafts.com/techniques-for-sewing-clothing-2978471","desc":"Use for: written step-by-step garment sewing tutorials with photos. Explains pattern markings, darts, seam finishes, and facings in plain language for beginners. A text-first companion to video instruction."},
         ],
         "Quilting": [
-            {"title":"The Spruce Crafts — Quilting","url":"https://www.thesprucecrafts.com/quilting-4162803","desc":"Use for: quilting fundamentals and beginner projects. Explains piecing, basting, quilting stitches, and binding with photo instruction, plus project patterns for first quilts. Reference when a user is starting quilting and needs the sequence of steps."},
+            {"title":"The Spruce Crafts — Quilting","url":"https://www.thesprucecrafts.com/quilting-4162899","desc":"Use for: quilting fundamentals and beginner projects. Explains piecing, quarter-inch seam allowances, basting, quilting stitches, and binding with photo instruction, plus free beginner quilt patterns. Reference when a user is starting quilting and needs the sequence of steps."},
         ],
     }),
     ("embroidery-directory", "Embroidery Directory", "Curated directory of embroidery resources.", "Find Embroidery & Needlework Resources", {
