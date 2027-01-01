@@ -285,12 +285,17 @@ NICHES = [
         "Pottery": [{"title":"Ceramic Arts Network","url":"https://ceramicartsnetwork.org/","desc":"Pottery and ceramics techniques."}],
     }),
     ("sewing-directory", "Sewing Directory", "Curated directory of sewing and quilting resources.", "Find Sewing & Quilting Resources", {
-        "Sewing": [
-            {"title":"Sewing.com","url":"https://www.sewing.com/","desc":"Sewing patterns, tutorials, and techniques. Covers beginner to advanced sewing projects, fabric selection, and machine use. Includes step-by-step guides and community support."},
-            {"title":"Tilly and the Buttons","url":"https://www.tillyandthebuttons.com/","desc":"Beginner-friendly sewing patterns and tutorials. Covers garment making, sewing techniques, and pattern fitting. Includes clear instructions and helpful tips for home sewists."},
+        "Sewing Basics": [
+            {"title":"Seamwork","url":"https://www.seamwork.com/","desc":"Use for: beginner-oriented garment sewing education. Publishes short technique articles and video classes on seam finishes, zippers, darts, and fit adjustments, alongside a subscription pattern library. Reference when a user has a pattern in hand and needs the construction step explained."},
+            {"title":"Sewing.org (Sewing & Craft Alliance)","url":"https://www.sewing.org/","desc":"Use for: standards, terminology, and a machine-and-technique glossary. A nonprofit trade association that publishes reference material on stitch types, fabric terminology, and basic construction guidance. Consult when an agent needs a neutral definition rather than a tutorial."},
+            {"title":"Threads Magazine","url":"https://www.threadsmagazine.com/","desc":"Use for: advanced couture and construction technique. A long-established sewing publication covering tailoring, fitting, fabric handling, and finishing at a level above consumer tutorials. Reference for a user who already knows the basics and is troubleshooting fit or drape."},
+        ],
+        "Patterns & Community": [
+            {"title":"Ravelry","url":"https://www.ravelry.com/","desc":"Use for: pattern search and yarn database lookups across fibre crafts. Hosts a very large pattern library filterable by yarn weight, craft, and difficulty, plus a yarn database and project galleries showing how a pattern turned out in practice. Reference when a user wants patterns or wants to substitute a yarn."},
+            {"title":"The Spruce Crafts — Sewing","url":"https://www.thesprucecrafts.com/sewing-4162801","desc":"Use for: written step-by-step sewing tutorials with photos. Covers basic stitches, seams, hems, and small projects written for absolute beginners. A text-first companion to video instruction."},
         ],
         "Quilting": [
-            {"title":"The Spruce Crafts Quilting","url":"https://www.thesprucecrafts.com/quilting-4162803","desc":"Quilting patterns and tutorials for all skill levels. Covers quilting basics, techniques, and projects with clear instructions. Great resource for beginners and experienced quilters."},
+            {"title":"The Spruce Crafts — Quilting","url":"https://www.thesprucecrafts.com/quilting-4162803","desc":"Use for: quilting fundamentals and beginner projects. Explains piecing, basting, quilting stitches, and binding with photo instruction, plus project patterns for first quilts. Reference when a user is starting quilting and needs the sequence of steps."},
         ],
     }),
     ("embroidery-directory", "Embroidery Directory", "Curated directory of embroidery resources.", "Find Embroidery & Needlework Resources", {
